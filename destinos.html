@@ -1,0 +1,800 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explora los mejores destinos turísticos de Ecuador: Costa, Sierra, Amazonía y Galápagos.">
+
+    <title>Destinos | ECUADOR TRAVEL</title>
+
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/854/854878.png">
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+
+    <header class="encabezado">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-earth-americas"></i>
+                ECUADOR<span>TRAVEL</span>
+            </a>
+
+            <ul class="menu" id="menu">
+
+                <li><a href="index.html">Inicio</a></li>
+
+                <li><a href="destinos.html" class="activo">Destinos</a></li>
+
+                <li><a href="contacto.html">Contacto</a></li>
+
+            </ul>
+
+            <div class="nav-botones">
+
+                <button class="boton-tema" id="botonTema" aria-label="Cambiar tema">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <button class="menu-movil" id="menuMovil" aria-label="Abrir menú">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main>
+
+        <!-- PORTADA DE DESTINOS -->
+
+        <section class="destinos-hero">
+            
+<!-- GALERIA INTERACTIVA DE DESTINOS -->
+
+<section class="galeria-destinos" id="galeria">
+
+    <div class="contenedor">
+
+        <div class="galeria-encabezado">
+
+            <span class="etiqueta">DESCUBRE ECUADOR</span>
+
+            <h2 class="titulo-seccion">
+                Paisajes que enamoran
+            </h2>
+
+            <p>
+                Recorre visualmente las maravillas naturales y culturales
+                que hacen de Ecuador un destino extraordinario.
+            </p>
+
+        </div>
+
+
+        <!-- VISOR DE IMAGENES -->
+
+        <div class="galeria-visor">
+
+            <div class="galeria-imagen-contenedor">
+
+                <img
+                    id="imagenGaleria"
+                    src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1400&q=85"
+                    alt="Paisaje de montañas de Ecuador"
+                >
+
+                <div class="galeria-capa">
+
+                    <span id="numeroGaleria">01 / 05</span>
+
+                    <h3 id="tituloGaleria">
+                        La majestuosidad de los Andes
+                    </h3>
+
+                    <p id="descripcionGaleria">
+                        Montañas, volcanes y paisajes que te dejarán sin palabras.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOTONES DE NAVEGACION -->
+
+            <button
+                type="button"
+                class="galeria-boton galeria-anterior"
+                id="galeriaAnterior"
+                aria-label="Imagen anterior"
+            >
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+
+            <button
+                type="button"
+                class="galeria-boton galeria-siguiente"
+                id="galeriaSiguiente"
+                aria-label="Imagen siguiente"
+            >
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+
+        </div>
+
+
+        <!-- CONTROLES INFERIORES -->
+
+        <div class="galeria-controles">
+
+            <div class="galeria-indicadores" id="galeriaIndicadores">
+
+                <button type="button" class="indicador activo" aria-label="Mostrar imagen 1"></button>
+
+                <button type="button" class="indicador" aria-label="Mostrar imagen 2"></button>
+
+                <button type="button" class="indicador" aria-label="Mostrar imagen 3"></button>
+
+                <button type="button" class="indicador" aria-label="Mostrar imagen 4"></button>
+
+                <button type="button" class="indicador" aria-label="Mostrar imagen 5"></button>
+
+            </div>
+
+
+            <button
+                type="button"
+                class="galeria-pausa"
+                id="galeriaPausa"
+                aria-label="Pausar reproducción automática"
+            >
+                <i class="fa-solid fa-pause"></i>
+                <span>Pausar</span>
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FIN DE GALERIA INTERACTIVA -->
+
+
+            <div class="destinos-hero-contenido">
+
+                <p class="etiqueta-destinos">
+                    DESCUBRE LUGARES INCREÍBLES
+                </p>
+
+                <h1>
+                    Explora los tesoros de <span>Ecuador</span>
+                </h1>
+
+                <p>
+                    Cuatro regiones, cientos de experiencias y
+                    destinos extraordinarios esperando por ti.
+                </p>
+
+                <a href="#catalogo" class="btn-principal">
+                    Explorar destinos
+                    <i class="fa-solid fa-arrow-down"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRESENTACION -->
+
+        <section class="introduccion-destinos" id="catalogo">
+
+            <div class="contenedor">
+
+                <div class="titulo-seccion">
+
+                    <p class="etiqueta">
+                        TU PRÓXIMA AVENTURA COMIENZA AQUÍ
+                    </p>
+
+                    <h2>
+                        Un país lleno de <span>maravillas</span>
+                    </h2>
+
+                    <p>
+                        Ecuador reúne playas, montañas, bosques
+                        tropicales y extraordinarias islas.
+                        Elige tu próximo destino y déjate sorprender.
+                    </p>
+
+                </div>
+
+
+                <!-- FILTROS -->
+
+                <div class="filtros-destinos">
+
+                    <button class="filtro activo" data-region="todos">
+                        Todos
+                    </button>
+
+                    <button class="filtro" data-region="costa">
+                        Costa
+                    </button>
+
+                    <button class="filtro" data-region="sierra">
+                        Sierra
+                    </button>
+
+                    <button class="filtro" data-region="amazonia">
+                        Amazonía
+                    </button>
+
+                    <button class="filtro" data-region="insular">
+                        Insular
+                    </button>
+
+                </div>
+
+
+                <!-- CATALOGO DE DESTINOS -->
+
+                <div class="catalogo-grid">
+
+
+                    <!-- GALAPAGOS -->
+
+                    <article class="destino-card" data-region="insular">
+
+                        <div class="destino-imagen">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=900"
+                                alt="Paisaje natural de las islas Galápagos"
+                                loading="lazy"
+                            >
+
+                            <span class="destino-region">
+                                INSULAR
+                            </span>
+
+                        </div>
+
+                        <div class="destino-info">
+
+                            <p class="destino-ubicacion">
+                                <i class="fa-solid fa-location-dot"></i>
+                                Islas Galápagos
+                            </p>
+
+                            <h3>Islas Galápagos</h3>
+
+                            <p>
+                                Descubre un paraíso natural lleno de
+                                especies únicas, playas y aguas cristalinas.
+                            </p>
+
+                            <a href="contacto.html">
+                                Más información
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- COTOPAXI -->
+
+                    <article class="destino-card" data-region="sierra">
+
+                        <div class="destino-imagen">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900"
+                                alt="Montañas y paisajes de la región Sierra"
+                                loading="lazy"
+                            >
+
+                            <span class="destino-region">
+                                SIERRA
+                            </span>
+
+                        </div>
+
+                        <div class="destino-info">
+
+                            <p class="destino-ubicacion">
+                                <i class="fa-solid fa-location-dot"></i>
+                                Provincia de Cotopaxi
+                            </p>
+
+                            <h3>Parque Nacional Cotopaxi</h3>
+
+                            <p>
+                                Maravíllate con uno de los volcanes
+                                más impresionantes de los Andes.
+                            </p>
+
+                            <a href="contacto.html">
+                                Más información
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- BAÑOS -->
+
+                    <article class="destino-card" data-region="sierra">
+
+                        <div class="destino-imagen">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=900"
+                                alt="Cascada rodeada de naturaleza"
+                                loading="lazy"
+                            >
+
+                            <span class="destino-region">
+                                SIERRA
+                            </span>
+
+                        </div>
+
+                        <div class="destino-info">
+
+                            <p class="destino-ubicacion">
+                                <i class="fa-solid fa-location-dot"></i>
+                                Baños de Agua Santa
+                            </p>
+
+                            <h3>Baños de Agua Santa</h3>
+
+                            <p>
+                                Vive la aventura entre cascadas,
+                                montañas y paisajes espectaculares.
+                            </p>
+
+                            <a href="contacto.html">
+                                Más información
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- CUENCA -->
+
+                    <article class="destino-card" data-region="sierra">
+
+                        <div class="destino-imagen">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?w=900"
+                                alt="Arquitectura de una ciudad histórica"
+                                loading="lazy"
+                            >
+
+                            <span class="destino-region">
+                                SIERRA
+                            </span>
+
+                        </div>
+
+                        <div class="destino-info">
+
+                            <p class="destino-ubicacion">
+                                <i class="fa-solid fa-location-dot"></i>
+                                Provincia del Azuay
+                            </p>
+
+                            <h3>Cuenca</h3>
+
+                            <p>
+                                Conoce su arquitectura histórica,
+                                cultura y hermosos espacios urbanos.
+                            </p>
+
+                            <a href="contacto.html">
+                                Más información
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- MONTANITA -->
+
+                    <article class="destino-card" data-region="costa">
+
+                        <div class="destino-imagen">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900"
+                                alt="Playa tropical de aguas cristalinas"
+                                loading="lazy"
+                            >
+
+                            <span class="destino-region">
+                                COSTA
+                            </span>
+
+                        </div>
+
+                        <div class="destino-info">
+
+                            <p class="destino-ubicacion">
+                                <i class="fa-solid fa-location-dot"></i>
+                                Provincia de Santa Elena
+                            </p>
+
+                            <h3>Montañita</h3>
+
+                            <p>
+                                Disfruta de sus playas, ambiente
+                                turístico y actividades junto al mar.
+                            </p>
+
+                            <a href="contacto.html">
+                                Más información
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- AMAZONIA -->
+
+                    <article class="destino-card" data-region="amazonia">
+
+                        <div class="destino-imagen">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=900"
+                                alt="Bosque tropical y vegetación natural"
+                                loading="lazy"
+                            >
+
+                            <span class="destino-region">
+                                AMAZONÍA
+                            </span>
+
+                        </div>
+
+                        <div class="destino-info">
+
+                            <p class="destino-ubicacion">
+                                <i class="fa-solid fa-location-dot"></i>
+                                Región amazónica
+                            </p>
+
+                            <h3>Selva Amazónica</h3>
+
+                            <p>
+                                Explora bosques tropicales y descubre
+                                la extraordinaria biodiversidad del Ecuador.
+                            </p>
+
+                            <a href="contacto.html">
+                                Más información
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- QUITO -->
+
+                    <article class="destino-card" data-region="sierra">
+
+                        <div class="destino-imagen">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=900"
+                                alt="Paisaje urbano de una ciudad"
+                                loading="lazy"
+                            >
+
+                            <span class="destino-region">
+                                SIERRA
+                            </span>
+
+                        </div>
+
+                        <div class="destino-info">
+
+                            <p class="destino-ubicacion">
+                                <i class="fa-solid fa-location-dot"></i>
+                                Provincia de Pichincha
+                            </p>
+
+                            <h3>Quito</h3>
+
+                            <p>
+                                Recorre una ciudad llena de historia,
+                                cultura y atractivos arquitectónicos.
+                            </p>
+
+                            <a href="contacto.html">
+                                Más información
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- MANABI -->
+
+                    <article class="destino-card" data-region="costa">
+
+                        <div class="destino-imagen">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1473116763249-2faaef81ccda?w=900"
+                                alt="Paisaje natural de playa y vegetación"
+                                loading="lazy"
+                            >
+
+                            <span class="destino-region">
+                                COSTA
+                            </span>
+
+                        </div>
+
+                        <div class="destino-info">
+
+                            <p class="destino-ubicacion">
+                                <i class="fa-solid fa-location-dot"></i>
+                                Provincia de Manabí
+                            </p>
+
+                            <h3>Puerto López</h3>
+
+                            <p>
+                                Descubre sus playas y disfruta de
+                                experiencias inolvidables junto al océano.
+                            </p>
+
+                            <a href="contacto.html">
+                                Más información
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+                <p class="resultado-destinos" id="resultadoDestinos" aria-live="polite">
+                    Mostrando todos los destinos.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECCION DE LAS CUATRO REGIONES -->
+
+        <section class="regiones">
+
+            <div class="contenedor">
+
+                <div class="titulo-seccion">
+
+                    <p class="etiqueta">
+                        CUATRO MUNDOS
+                    </p>
+
+                    <h2>
+                        Cuatro regiones, una sola <span>aventura</span>
+                    </h2>
+
+                </div>
+
+
+                <div class="regiones-grid">
+
+                    <article class="region-item">
+
+                        <i class="fa-solid fa-umbrella-beach"></i>
+
+                        <h3>Costa</h3>
+
+                        <p>
+                            Playas, gastronomía y paisajes del Pacífico.
+                        </p>
+
+                    </article>
+
+
+                    <article class="region-item">
+
+                        <i class="fa-solid fa-mountain-sun"></i>
+
+                        <h3>Sierra</h3>
+
+                        <p>
+                            Montañas, volcanes y ciudades históricas.
+                        </p>
+
+                    </article>
+
+
+                    <article class="region-item">
+
+                        <i class="fa-solid fa-tree"></i>
+
+                        <h3>Amazonía</h3>
+
+                        <p>
+                            Selvas, ríos y biodiversidad extraordinaria.
+                        </p>
+
+                    </article>
+
+
+                    <article class="region-item">
+
+                        <i class="fa-solid fa-water"></i>
+
+                        <h3>Insular</h3>
+
+                        <p>
+                            Islas únicas y maravillas del océano.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INVITACION -->
+
+        <section class="invitacion">
+
+            <div class="invitacion-contenido">
+
+                <p>ECUADOR TE ESTÁ ESPERANDO</p>
+
+                <h2>Tu próxima aventura comienza hoy</h2>
+
+                <a href="contacto.html" class="btn-blanco">
+                    Contáctanos
+                    <i class="fa-solid fa-paper-plane"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PAGINA -->
+
+    <footer class="footer">
+
+        <div class="footer-contenedor">
+
+            <div class="footer-marca">
+
+                <a href="index.html" class="logo">
+                    <i class="fa-solid fa-earth-americas"></i>
+                    ECUADOR<span>TRAVEL</span>
+                </a>
+
+                <p>
+                    Descubre la belleza de Ecuador y vive
+                    experiencias que recordarás para siempre.
+                </p>
+
+            </div>
+
+
+            <div class="footer-enlaces">
+
+                <h3>Navegación</h3>
+
+                <a href="index.html">Inicio</a>
+                <a href="destinos.html">Destinos</a>
+                <a href="contacto.html">Contacto</a>
+
+            </div>
+
+
+            <div class="footer-enlaces">
+
+                <h3>Regiones</h3>
+
+                <a href="#catalogo">Costa</a>
+                <a href="#catalogo">Sierra</a>
+                <a href="#catalogo">Amazonía</a>
+                <a href="#catalogo">Insular</a>
+
+            </div>
+
+
+            <div class="footer-social">
+
+                <h3>Síguenos</h3>
+
+                <div class="redes">
+
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-final">
+
+            <p>
+                © <span id="anio"></span> ECUADOR TRAVEL.
+                Proyecto académico de Desarrollo de Aplicaciones Web.
+            </p>
+
+            <p>Hecho con pasión por Ecuador 🇪🇨</p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

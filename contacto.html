@@ -1,0 +1,430 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contacto | Ecuador Travel</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO Y MENU -->
+
+    <header class="encabezado">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-earth-americas"></i>
+                ECUADOR <span>TRAVEL</span>
+            </a>
+
+            <ul class="menu" id="menu">
+
+                <li><a href="index.html">Inicio</a></li>
+
+                <li><a href="destinos.html">Destinos</a></li>
+
+                <li><a href="contacto.html" class="activo">Contacto</a></li>
+
+            </ul>
+
+            <div class="nav-botones">
+
+                <button class="boton-tema" id="botonTema" aria-label="Cambiar tema">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <button class="menu-movil" id="menuMovil" aria-label="Abrir menú">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- PORTADA DE CONTACTO -->
+
+    <section class="contacto-hero">
+
+        <div class="contacto-hero-contenido">
+
+            <span class="etiqueta-destinos">ESTAMOS PARA AYUDARTE</span>
+
+            <h1>Hablemos de tu próxima aventura</h1>
+
+            <p>
+                Queremos ayudarte a descubrir los lugares más increíbles
+                del Ecuador. Cuéntanos qué destino te gustaría visitar.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- SECCION PRINCIPAL DE CONTACTO -->
+
+    <main>
+
+        <section class="contacto-seccion">
+
+            <div class="contenedor contacto-contenedor">
+
+                <!-- INFORMACION DE CONTACTO -->
+
+                <div class="contacto-informacion">
+
+                    <span class="etiqueta">CONTACTO</span>
+
+                    <h2>Tu aventura comienza aquí</h2>
+
+                    <p>
+                        Estamos listos para orientarte y ayudarte a planificar
+                        una experiencia inolvidable por Ecuador.
+                    </p>
+
+                    <div class="contacto-dato">
+
+                        <div class="contacto-icono">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+
+                        <div>
+                            <h3>Ubicación</h3>
+                            <p>Ecuador</p>
+                        </div>
+
+                    </div>
+
+                    <div class="contacto-dato">
+
+                        <div class="contacto-icono">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+
+                        <div>
+                            <h3>Correo electrónico</h3>
+                            <p>info@ecuadortravel.com</p>
+                        </div>
+
+                    </div>
+
+                    <div class="contacto-dato">
+
+                        <div class="contacto-icono">
+                            <i class="fa-solid fa-globe"></i>
+                        </div>
+
+                        <div>
+                            <h3>Descubre Ecuador</h3>
+                            <p>Explora nuestras cuatro regiones naturales.</p>
+                        </div>
+
+                    </div>
+
+                    <div class="contacto-mensaje">
+
+                        <i class="fa-solid fa-plane"></i>
+
+                        <p>
+                            Cada viaje es una nueva historia.
+                            ¡Nos encantará ayudarte a comenzar la tuya!
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FORMULARIO DE CONTACTO -->
+
+                <div class="contacto-formulario">
+
+                    <h2>Solicita información</h2>
+
+                    <p class="formulario-descripcion">
+                        Completa los siguientes datos para conocer tu consulta.
+                    </p>
+
+                    <form id="formularioContacto" novalidate>
+
+                        <div class="form-grupo">
+
+                            <label for="nombre">Nombre completo</label>
+
+                            <input
+                                type="text"
+                                id="nombre"
+                                name="nombre"
+                                placeholder="Escribe tu nombre"
+                                required
+                            >
+
+                            <small class="error-mensaje" id="errorNombre"></small>
+
+                        </div>
+
+
+                        <div class="form-fila">
+
+                            <div class="form-grupo">
+
+                                <label for="correo">Correo electrónico</label>
+
+                                <input
+                                    type="email"
+                                    id="correo"
+                                    name="correo"
+                                    placeholder="ejemplo@correo.com"
+                                    required
+                                >
+
+                                <small class="error-mensaje" id="errorCorreo"></small>
+
+                            </div>
+
+
+                            <div class="form-grupo">
+
+                                <label for="telefono">Teléfono</label>
+
+                                <input
+                                    type="tel"
+                                    id="telefono"
+                                    name="telefono"
+                                    placeholder="Ej. 0991234567"
+                                    required
+                                >
+
+                                <small class="error-mensaje" id="errorTelefono"></small>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-grupo">
+
+                            <label for="destino">Destino de interés</label>
+
+                            <select id="destino" name="destino" required>
+
+                                <option value="">Selecciona un destino</option>
+
+                                <option value="Galápagos">Galápagos</option>
+
+                                <option value="Cotopaxi">Cotopaxi</option>
+
+                                <option value="Baños">Baños</option>
+
+                                <option value="Cuenca">Cuenca</option>
+
+                                <option value="Montañita">Montañita</option>
+
+                                <option value="Amazonía">Amazonía</option>
+
+                                <option value="Quito">Quito</option>
+
+                                <option value="Puerto López">Puerto López</option>
+
+                                <option value="Otro">Otro destino</option>
+
+                            </select>
+
+                            <small class="error-mensaje" id="errorDestino"></small>
+
+                        </div>
+
+
+                        <div class="form-fila">
+
+                            <div class="form-grupo">
+
+                                <label for="fecha">Fecha aproximada del viaje</label>
+
+                                <input
+                                    type="date"
+                                    id="fecha"
+                                    name="fecha"
+                                >
+
+                            </div>
+
+
+                            <div class="form-grupo">
+
+                                <label for="personas">Número de viajeros</label>
+
+                                <select id="personas" name="personas" required>
+
+                                    <option value="">Selecciona</option>
+
+                                    <option value="1">1 persona</option>
+
+                                    <option value="2">2 personas</option>
+
+                                    <option value="3">3 personas</option>
+
+                                    <option value="4">4 personas</option>
+
+                                    <option value="5">5 personas</option>
+
+                                    <option value="6 o más">6 o más personas</option>
+
+                                </select>
+
+                                <small class="error-mensaje" id="errorPersonas"></small>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-grupo">
+
+                            <label for="mensaje">Cuéntanos sobre tu viaje</label>
+
+                            <textarea
+                                id="mensaje"
+                                name="mensaje"
+                                rows="5"
+                                placeholder="Escribe aquí tu consulta..."
+                                required
+                            ></textarea>
+
+                            <small class="error-mensaje" id="errorMensaje"></small>
+
+                        </div>
+
+
+                        <div class="form-privacidad">
+
+                            <input
+                                type="checkbox"
+                                id="privacidad"
+                                name="privacidad"
+                                required
+                            >
+
+                            <label for="privacidad">
+                                Acepto que mis datos sean utilizados para responder
+                                a mi solicitud.
+                            </label>
+
+                        </div>
+
+                        <small class="error-mensaje" id="errorPrivacidad"></small>
+
+
+                        <button type="submit" class="btn-principal boton-enviar">
+
+                            Enviar solicitud
+
+                            <i class="fa-solid fa-paper-plane"></i>
+
+                        </button>
+
+
+                        <p id="mensajeExito" class="mensaje-exito" aria-live="polite"></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PAGINA -->
+
+    <footer class="footer">
+
+        <div class="footer-contenedor">
+
+            <div class="footer-marca">
+
+                <a href="index.html" class="logo">
+                    <i class="fa-solid fa-earth-americas"></i>
+                    ECUADOR <span>TRAVEL</span>
+                </a>
+
+                <p>
+                    Vive Ecuador, descubre lo extraordinario.
+                </p>
+
+            </div>
+
+
+            <div class="footer-enlaces">
+
+                <h3>Explora</h3>
+
+                <a href="index.html">Inicio</a>
+
+                <a href="destinos.html">Destinos</a>
+
+                <a href="contacto.html">Contacto</a>
+
+            </div>
+
+
+            <div class="footer-social">
+
+                <h3>Síguenos</h3>
+
+                <div class="redes">
+
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-final">
+
+            <p>
+                © <span id="anio"></span> Ecuador Travel. Todos los derechos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
